@@ -16,7 +16,7 @@ def setup_database():
     )# 1.Creating expenses table 
     cursor.execute(
         """CREATE TABLE IF NOT EXISTS expenses(
-            expenses_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            expense_id INTEGER PRIMARY KEY AUTOINCREMENT,
             user_id INTEGER NOT NULL,
             amount REAL NOT NULL CHECK(amount > 0),
             raw_discription TEXT NOT NULL,
